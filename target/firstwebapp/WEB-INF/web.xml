@@ -1,0 +1,57 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>fservlet</servlet-name>
+  	<display-name>fservlet</display-name>
+  	<description></description>
+  	<servlet-class>p1.fservlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Addtwonumbers</servlet-name>
+  	<display-name>Addtwonumbers</display-name>
+  	<description></description>
+  	<servlet-class>p1.Addtwonumbers</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Multiplicationtable</servlet-name>
+  	<display-name>Multiplicationtable</display-name>
+  	<description></description>
+  	<servlet-class>p1.Multiplicationtable</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Addcontroller</servlet-name>
+  	<display-name>Addcontroller</display-name>
+  	<description></description>
+  	<servlet-class>p2.Addcontroller</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>StudentController</servlet-name>
+  	<display-name>StudentController</display-name>
+  	<description></description>
+  	<servlet-class>p2.StudentController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>fservlet</servlet-name>
+  	<url-pattern>/fservlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Addtwonumbers</servlet-name>
+  	<url-pattern>/Addtwonumbers</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Multiplicationtable</servlet-name>
+  	<url-pattern>/Multiplicationtable</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Addcontroller</servlet-name>
+  	<url-pattern>/Addcontroller</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>StudentController</servlet-name>
+  	<url-pattern>/StudentController</url-pattern>
+  </servlet-mapping>
+</web-app>
